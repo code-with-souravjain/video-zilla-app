@@ -9,7 +9,7 @@ const Banner = () => {
     <div className="w-full min-h-screen flex flex-col lg:flex-row items-center justify-center gap-10 px-6 md:px-12 lg:px-20 py-16 bg-[#f9f0f3]">
 
       {/* LEFT TEXT SECTION */}
-      <div className="w-full lg:w-1/2 md:text-center lg:text-left">
+      <div className="w-full lg:w-1/2 md:text-left lg:text-left">
         
         <div className="bg-white w-fit lg:mx-0 px-6 py-2 rounded-lg shadow-sm">
           <h3 className="text-pink-600 font-bold text-lg">We capture your memories</h3>

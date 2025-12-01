@@ -15,7 +15,7 @@ const AboutCounter = () => {
   ];
 
   return (
-    <div className='w-full flex items-start py-3 justify-between flex-wrap'>
+    <div className='w-full flex items-start  justify-between flex-wrap'>
       {aboutcounter.map((elem, index) => (
         <div key={index} className='w-70 p-3 flex gap-5 mb-2'>
           

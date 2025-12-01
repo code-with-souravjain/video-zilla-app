@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Button from "../components/Button";
+import { Link } from "react-router-dom";
+import Gallery from "../pages/Gallery";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -26,36 +28,35 @@ const Navbar = () => {
     >
       {/* LEFT - LOGO */}
       <div className="navbar-start">
-        <a href="/">
+        <Link href="/">
           <h1 className="text-2xl font-bold">
             <span className="text-pink-500">Video</span>
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 text-white px-2 py-1 rounded-md ml-2">
-              Zilla
+            Zilla
             </span>
           </h1>
-        </a>
+        </Link>
       </div>
 
       {/* CENTER - DESKTOP MENU */}
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
-          <li><a>Home</a></li>
-          <li><a>About Us</a></li>
-          <li><a>Gallery</a></li>
-          <li><a>Blogs</a></li>
-          <li><a>Portfolio</a></li>
+          <li><Link>Home</Link></li>
+          <li><Link>About Us</Link></li>
+          <li><Link to="/gallery">Gallery</Link></li>
 
           <li>
             <details>
               <summary>Services</summary>
               <ul className="p-2 w-50 bg-white">
-                <li><a>Web-Dev</a></li>
-                <li><a>DevOps</a></li>
+                <li><Link>Web-Dev</Link></li>
+                <li><Link>DevOps</Link></li>
               </ul>
             </details>
           </li>
 
-          <li><a>Contact Us</a></li>
+          <li><Link>Blogs</Link></li>
+          <li><Link to="/contact-us">Contact Us</Link></li>
         </ul>
       </div>
 
@@ -90,23 +91,23 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content mt-3 z-[999] p-2 shadow bg-white rounded-box w-52"
           >
-            <li><a>Home</a></li>
-            <li><a>About Us</a></li>
-            <li><a>Gallery</a></li>
-            <li><a>Blogs</a></li>
-            <li><a>Portfolio</a></li>
+            <li><Link>Home</Link></li>
+            <li><Link>About Us</Link></li>
+            <li><Link>Gallery</Link></li>
+            <li><Link>Blogs</Link></li>
+            <li><Link>Portfolio</Link></li>
 
             <li>
               <details>
                 <summary>Services</summary>
                 <ul className="p-2 bg-white">
-                  <li><a>Web-Dev</a></li>
-                  <li><a>DevOps</a></li>
+                  <li><Link>Web-Dev</Link></li>
+                  <li><Link>DevOps</Link></li>
                 </ul>
               </details>
             </li>
 
-            <li><a>Contact Us</a></li>
+            <li><Link>Contact Us</Link></li>
           </ul>
         </div>
       </div>

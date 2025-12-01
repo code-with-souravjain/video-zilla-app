@@ -1,22 +1,21 @@
 import React from 'react'
-import Navbar from '../components/Navbar'
 import Banner from '../components/Banner'
 import About from '../components/About'
 import Cards from '../components/Cards'
 import Reviews from '../components/Reviews'
-import Footer from '../components/Footer'
 import CalltoAction from '../components/CalltoAction'
+import Portfolio from '../components/Portfolio'
 
 const Home = () => {
   return (
     <div>
-        <Navbar/>
+
         <Banner/>
         <About/>
         <Cards/>
+        <Portfolio/>
         <CalltoAction/>
         <Reviews/>
-        <Footer/>
     </div>
   )
 }
